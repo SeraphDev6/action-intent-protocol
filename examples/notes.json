@@ -1,0 +1,10 @@
+{
+  "name": "Notes",
+  "provider": "org.example.notes",
+  "command": "python3",
+  "args": ["examples/notes_server.py"],
+  "presets": [
+    {"tool": "add_note", "params": {"text": "Call back"}, "label": "Add note: call back"},
+    {"tool": "add_note", "params": {"text": "Need help"}, "label": "Add note: need help"}
+  ]
+}

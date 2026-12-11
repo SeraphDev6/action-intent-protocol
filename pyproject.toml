@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aip"
+version = "0.1.0"
+description = "Reference implementation of the Action Intent Protocol, draft 01"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.6", "jsonschema>=4.20"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+aip-broker = "aip_broker.__main__:main"
+aip-scan = "aip_scan.__main__:main"
+aip-mcp = "aip_mcp.__main__:main"
+
+[tool.setuptools]
+packages = ["aip_broker", "aip_client", "aip_scan", "aip_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

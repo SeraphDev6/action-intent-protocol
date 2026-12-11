@@ -1,0 +1,6 @@
+{
+  "rules": [
+    {"match": "*/*delete*", "irreversible": true, "min_risk": 3},
+    {"match": "org.example.notes/clear_notes", "min_risk": 3}
+  ]
+}
