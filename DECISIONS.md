@@ -4,17 +4,19 @@ Decisions made while building the AIP reference implementation without
 stopping to ask. Each says what was decided, why, and how to undo it.
 Newest work is at the bottom.
 
-## Needs you
+## Settled with Wesley
 
 **D1. Pushed to `SeraphDev6/action-intent-protocol` on 12 December 2026.**
 Resolved. The code first existed only as a local git history, because this
 workspace could not create a repository. It was pushed once the repository
 existed.
 
-**D2. No license file.**
-Open source was discussed as the plan, but which license is your call and it
-is hard to take back once published.
-*To resolve:* name one. Apache-2.0 would match ACAT and includes a patent grant.
+**D2. Licensed under Apache-2.0** (Wesley's choice, 12 December 2026).
+Resolved. The copyright line names Wesley Giles as an individual. Change it
+in `README.md` if SeraphDev LLC should hold it.
+
+**D24. The repository stays private for now** (Wesley's choice).
+It opens once there has been a good deal of local testing and work.
 
 ## Protocol changes forced by the code (now in spec draft 01)
 

@@ -103,3 +103,7 @@ real switch. See `DECISIONS.md` for what was decided along the way and why.
 - Text entry: actions whose parameters need free text are reachable only
   through presets.
 - Windows named pipes, and a binary encoding.
+
+## License
+
+Apache License 2.0. See `LICENSE`. Copyright 2026 Wesley Giles.
