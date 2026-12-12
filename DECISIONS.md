@@ -6,12 +6,10 @@ Newest work is at the bottom.
 
 ## Needs you
 
-**D1. Nothing was pushed to GitHub.**
-The GitHub CLI token in this workspace is invalid, and the repository tools
-available can attach an existing repo but cannot create one. I did not put
-this code into any existing SeraphDev6 repo, because each of those is a
-separate project. The code has a local git history ready to push.
-*To resolve:* create an empty private repo (suggested name `aip`) and say so.
+**D1. Pushed to `SeraphDev6/action-intent-protocol` on 12 December 2026.**
+Resolved. The code first existed only as a local git history, because this
+workspace could not create a repository. It was pushed once the repository
+existed.
 
 **D2. No license file.**
 Open source was discussed as the plan, but which license is your call and it
